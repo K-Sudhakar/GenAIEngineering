@@ -1,0 +1,24 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments, caches, and runtime data
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.sqlite3-*
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Frontend dependencies and generated build output
+frontend/node_modules/
+frontend/dist/
+
+# Lesson materials and tests are not needed by the web deployment
+/*/lesson.ipynb
+/*/app.py
+/*/framework_app.py
+/tests/
